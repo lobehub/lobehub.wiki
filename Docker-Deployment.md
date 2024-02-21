@@ -1,0 +1,1 @@
+Move to: https://chat-docs.lobehub.com/en/self-hosting/platform/docker
