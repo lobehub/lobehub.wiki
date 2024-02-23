@@ -1,1 +1,0 @@
-Move to: [Docker Deployment](https://chat-previehttps://chat-docs.lobehub.com/en/self-hosting/platform/dockerw.lobehub.com/?utm_source=github&utm_medium=wiki&utm_campaign=search) 
